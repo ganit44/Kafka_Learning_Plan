@@ -1,0 +1,33 @@
+{
+  "languages": {
+    "Java": {
+      "tab_size": 4,
+      "hard_tabs": false,
+      "format_on_save": "on",
+      "formatter": "language_server",
+      "language_servers": ["jdtls"],
+      "debuggers": ["Java"]
+    }
+  },
+  "lsp": {
+    "jdtls": {
+      "settings": {
+        "java_home": "C:\\Program Files\\Zulu\\zulu-21",
+        "lombok_support": true,
+        "jdk_auto_download": false,
+        "min_memory": "1G",
+        "max_memory": "2G"
+      }
+    }
+  },
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/.zed",
+    "**/target",
+    "**/build",
+    "**/.gradle",
+    "**/.mvn",
+    "**/*.class"
+  ]
+}
+

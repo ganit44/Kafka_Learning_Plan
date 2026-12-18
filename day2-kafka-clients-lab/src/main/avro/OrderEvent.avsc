@@ -1,0 +1,14 @@
+{
+  "type": "record",
+  "name": "OrderEvent",
+  "namespace": "com.kafka.mastery.avro",
+  "doc": "Transactional Order Event Schema for Kafka Processing",
+  "fields": [
+    { "name": "orderId", "type": "string" },
+    { "name": "customerId", "type": "string" },
+    { "name": "amount", "type": "double" },
+    { "name": "currency", "type": "string" },
+    { "name": "status", "type": "string" },
+    { "name": "eventTimestamp", "type": "long" }
+  ]
+}
