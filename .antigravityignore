@@ -1,0 +1,80 @@
+# ==========================================
+# Version Control & IDE / Editor Metadata
+# ==========================================
+.git/
+.svn/
+.hg/
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Java / Spring Boot (Maven & Gradle)
+# ==========================================
+# Build outputs
+target/
+build/
+out/
+bin/
+.gradle/
+.mvn/wrapper/maven-wrapper.jar
+gradle/wrapper/gradle-wrapper.jar
+
+# Compiled artifacts & archives
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# JVM diagnostics, crash logs & heap dumps
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+*.jfr
+*.dump
+
+# ==========================================
+# Lockfiles, Logs & Large Data / Local State
+# ==========================================
+Cargo.lock
+*.log
+logs/
+tmp/
+temp/
+coverage/
+*.lcov
+*.profraw
+*.profdata
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.avro
+*.csv
+*.json.bak
+
+# ==========================================
+# Secrets & Local Environment (Good Hygiene)
+# ==========================================
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.p12
